@@ -101,7 +101,7 @@
 #include "lib99.h"
 
 int main() {
-    Logger::log("Hello from crafted project!");
+    Logger::log("Hello from CRAFTED PROJECT!");
     lib01_function();
     lib02_function();
     lib03_function();
