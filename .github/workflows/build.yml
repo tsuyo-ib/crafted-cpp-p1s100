@@ -32,8 +32,8 @@ jobs:
 
       # Visual Studio is multi-config, so on Windows the binary lands in a
       # Release/ subdirectory instead of directly in build/.
-      - name: Run
-        run: ${{ runner.os == 'Windows' && 'build/Release/Project1.exe' || './build/Project1' }}
+      - name: Run and verify first line
+        run: python3 tests/test_first_line.py ${{ runner.os == 'Windows' && 'build/Release/Project1.exe' || './build/Project1' }}
 
       - name: Upload binary
         uses: actions/upload-artifact@v4
